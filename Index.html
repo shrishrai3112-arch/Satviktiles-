@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Satviktiles - Premium Paver Blocks</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Segoe UI', sans-serif; }
+        body { background-color: #f4f6f9; color: #333; line-height: 1.6; }
+        header { background-color: #1a252f; color: white; padding: 20px 50px; display: flex; justify-content: space-between; align-items: center; position: sticky; top: 0; z-index: 1000; }
+        .logo { font-size: 28px; font-weight: bold; color: #f39c12; }
+        nav a { color: white; text-decoration: none; margin-left: 20px; font-weight: 500; }
+        
+        .hero { 
+            background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1590060444352-bf2389ff42e4?auto=format&fit=crop&w=1600&q=80') no-repeat center center/cover; 
+            height: 50vh; color: white; display: flex; flex-direction: column; justify-content: center; align-items: center; text-align: center; padding: 20px; 
+        }
+        
+        .hero h1 { font-size: 42px; margin-bottom: 15px; }
+        .hero p { font-size: 18px; max-width: 700px; margin-bottom: 25px; }
+        .btn { background-color: #f39c12; color: white; padding: 12px 30px; text-decoration: none; border-radius: 5px; font-weight: bold; text-transform: uppercase; }
+        
+        .container { max-width: 1200px; margin: 50px auto; padding: 0 20px; }
+        .about { text-align: center; background: white; padding: 40px; border-radius: 8px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); }
+        
+        .highlight-box { background: #e67e22; color: white; text-align: center; padding: 15px; font-size: 20px; font-weight: bold; border-radius: 5px; margin-top: 20px; }
+
+        .products-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; margin-top: 40px; }
+        .product-card { background: white; border-radius: 8px; overflow: hidden; box-shadow: 0 4px 15px rgba(0,0,0,0.05); text-align: center; border: 1px solid #ddd; transition: transform 0.3s; display: flex; flex-direction: column; justify-content: space-between; }
+        .product-card:hover { transform: translateY(-5px); }
+        .product-card .img-container { width: 100%; height: 350px; background-color: #eaeaea; display: flex; align-items: center; justify-content: center; color: #555; font-weight: bold; font-size: 18px; border-bottom: 1px solid #eee; position: relative; }
+        
+        /* तस्वीरों के न होने पर सुंदर बॉक्स दिखाने के लिए स्टाइल */
+        .product-card .img-container::before { content: "📸 [Paver Design View]"; display: flex; align-items: center; justify-content: center; width: 100%; height: 100%; background: #e9ecef; color: #495057; font-size: 16px; }
+        .product-card img { display: none; } /* जब आप फोल्डर अपलोड करेंगे तब इसे हटा सकते हैं */
+
+        .product-card-content { padding: 20px; flex-grow: 1; display: flex; flex-direction: column; justify-content: space-between; }
+        .product-card h3 { color: #1a252f; font-size: 22px; margin-bottom: 10px; font-weight: bold; }
+        .product-card p { color: #666; font-size: 14px; margin-bottom: 15px; }
+        .product-card .tag { display: inline-block; background: #e67e22; color: white; padding: 4px 12px; font-size: 12px; font-weight: bold; border-radius: 3px; align-self: center; }
+        
+        .contact-info { background-color: #1a252f; color: white; padding: 50px 20px; text-align: center; }
+        .address-box { margin-top: 25px; padding: 25px 40px; border: 1px solid #f39c12; display: inline-block; border-radius: 5px; background-color: #2c3e50; text-align: left; }
+        .address-box p { margin-bottom: 8px; font-size: 16px; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div class="logo">Satviktiles</div>
+        <nav>
+            <a href="#about">About</a>
+            <a href="#products">Products</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Satviktiles - Premium Paver Blocks</h1>
+        <p>बिजनौर, अकबराबाद की सबसे भरोसेमंद पेवर ब्लॉक मैन्युफैक्चरिंग फैक्टरी। वर्ल्ड-क्लास मजबूती।</p>
+        <a href="#contact" class="btn">Enquiry Now / संपर्क करें</a>
+    </section>
+
+    <section class="container about" id="about">
+        <h2>About Us</h2>
+        <p>Satviktiles में हम उच्च तकनीक और बेहतरीन कंक्रीट मटेरियल के साथ हैवी-ड्यूटी पेवर ब्लॉक्स बनाते हैं। हमारी फैक्टरी में बने पेवर ब्लॉक्स सड़कों, parking एरिया, पेट्रोल पंप और रास्तों के लिए सबसे मजबूत और टिकाऊ माने जाते हैं।</p>
+    </section>
+
+    <section class="container" id="products">
+        <h2 style="text-align: center;">Our Complete Factory Collection (हमारे असली डिज़ाइन्स)</h2>
+        
+        <div class="highlight-box">
+            🔥 We Offer 100+ Types of Pavers in the Range of M15 to M50 Grades!
+        </div>
+
+        <div class="products-grid">
+            
+            <!-- Product 1 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>Rounduble (Dumbbell) Pavers</h3>
+                        <p>लाल, पीले और ग्रे कॉम्बिनेशन में क्लासिक डमरू शेप पेवर ब्लॉक। भारी गाड़ियों के रास्तों और गोदामों के लिए सर्वोत्तम ग्रिप।</p>
+                    </div>
+                    <span class="tag">Heavy Duty Interlocking</span>
+                </div>
+            </div>
+            
+            <!-- Product 2 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>9-Down Checkered Pavers</h3>
+                        <p>लाइट ग्रे और डार्क ब्लैक शेड में बिछाया गया मॉडर्न स्क्वायर चेकर्ड डिज़ाइन। पैदल रास्तों और आँगन के लिए सबसे साफ़ लुक।</p>
+                    </div>
+                    <span class="tag">Matte Finish</span>
+                </div>
+            </div>
+            
+            <!-- Product 3 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>Cosmic (Wave) Pavers</h3>
+                        <p>गुलाबी और सफ़ेद रंगों के मेल से बना वेव कटर कर्व डिज़ाइन। यह आपके घर के सामने के रास्तों को एक आलीशान टेक्सचर देता है</p>
+                    </div>
+                    <span class="tag">Premium Look</span>
+                </div>
+            </div>
+            
+            <!-- Product 4 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>Hexagon Pavers</h3>
+                        <p>डार्क ग्रे और वाइट डायमंड ब्लॉक्स के जुड़ने से बना बेहतरीन षट्कोण (Hexagon) स्टार डिज़ाइन। बड़े पार्किंग लॉट्स के लिए आकर्षक विकल्प।</p>
+                    </div>
+                    <span class="tag">Elegant Pattern</span>
+                </div>
+            </div>
+            
+            <!-- Product 5 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>Hexagon Diamond Pattern</h3>
+                        <p>सफ़ेद और काले रंग का स्लीक डायमंड टेक्सचर ब्लॉक। यह कम जगह में भी शानदार ज्यामितीय लुक पैदा करता है।</p>
+                    </div>
+                    <span class="tag">Stylish Look</span>
+                </div>
+            </div>
+            
+            <!-- Product 6 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>3D Star Pavers</h3>
+                        <p>आकर्षक स्टार और समानांतर डायमंडパターン का लाइव सेट-अप। ओपनिया और वॉकवे के लिए सबसे ज़्यादा डिमांडिंग डिज़ाइन।</p>
+                    </div>
+                    <span class="tag">Trending 3D Design</span>
+                </div>
+            </div>
+            
+            <!-- Product 7 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>Puzzle Paver Blocks</h3>
+                        <p>लाल, पीले और ग्रे रंगों का शानदार पज़ल ब्लॉक सेटअप। इंटरलॉकिंग इतनी मजबूत कि बिना सीमेंट के भी सालों-साल अपनी जगह से न हिले।</p>
+                    </div>
+                    <span class="tag">Super Grip Mesh</span>
+                </div>
+            </div>
+            
+            <!-- Product 8 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>Red & Yellow Checkered</h3>
+                        <p>चटक लाल और ब्राइट पीले रंगों का स्क्वायर चेकर्ड पैटर्न। दुकानों के सामने, पेट्रोल पंप और कमर्शियल स्पेस के लिए एकदम चमकदार लुक।</p>
+                    </div>
+                    <span class="tag">High Visibility</span>
+                </div>
+            </div>
+            
+            <!-- Product 9 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>Black & White Checkered</h3>
+                        <p>एंटी-स्किड ग्रिप के साथ ब्लैक और वाइट का स्क्वायर ब्लॉक कॉम्बिनेशन। बारिश के दिनों में भी इसपर गाड़ियां फिसलती नहीं हैं।</p>
+                    </div>
+                    <span class="tag">Anti-Skid Texture</span>
+                </div>
+            </div>
+            
+            <!-- Product 10 -->
+            <div class="product-card">
+                <div class="img-container"></div>
+                <div class="product-card-content">
+                    <div>
+                        <h3>Zig-Zag Pavers</h3>
+                        <p>वाइट, रेड और येलो का हैवी लोड वेव कॉम्बिनेशन टेक्सचर। इसकी यूनिक फिनिशिंग रास्तों को चौड़ा और साफ़-सुथरा लुक देती है।</p>
+                    </div>
+                    <span class="tag">Top Selling Zig-Zag</span>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+
+    <section class="contact-info" id="contact">
+        <h2>Contact Us / संपर्क करें</h2>
+        <div class="address-box">
+            <p style="font-weight: bold; font-size: 20px; color: #f39c12; margin-bottom: 15px;">Satviktiles Factory</p>
+            <p><strong>Owner Name:</strong> Satish</p>
+            <p><strong>Mobile No:</strong> +91 9837769334</p>
+            <p><strong>Address:</strong> Akabarabad, Bijnor, Uttar Pradesh (UP), India</p>
+        </div>
+    </section>
+
+    <footer style="background-color: #111; color: #777; text-align: center; padding: 15px; font-size: 14px;">
+        <p>&copy; 2026 Satviktiles. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
